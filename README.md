@@ -30,7 +30,7 @@ Blinders 是 macOS 的專注 App。它擋住會讓你分心的網站和 App，�
 
 ## 安裝
 
-需要 macOS 11 以上。**[下載 Blinders.zip](../../releases/latest/download/Blinders.zip)**
+需要 macOS 11 以上，Intel 與 Apple 晶片（M 系列）都是原生版本。**[下載 Blinders.zip](../../releases/latest/download/Blinders.zip)**
 
 ### 第一次打開
 
@@ -56,7 +56,6 @@ Blinders 沒有上架 App Store，也沒有經過 Apple 公證，所以 macOS �
 
 - **找不到「強制打開」？** 這個按鈕只在嘗試打開後的一小時內出現，回到步驟 2 再打開一次。
 - **macOS 14 以前**：也可以在 Blinders 上按右鍵 →「打開」→「打開」。
-- **Apple 晶片（M 系列）**：如果跳出安裝 Rosetta 的視窗，按「安裝」。
 
 Apple 的說明：[在 Mac 上安全地打開 App](https://support.apple.com/zh-tw/102445)
 
@@ -80,7 +79,7 @@ Apple 的說明：[在 Mac 上安全地打開 App](https://support.apple.com/zh-
 
 - **每台 iPhone、iPad 先裝一次憑證**：用 Safari 打開頁面上的憑證網址、安裝描述檔，再到「設定 → 一般 → 關於本機 → 憑證信任設定」打開 Blinders。
 - **同一個 Wi-Fi**：裝好憑證就能用。
-- **在外面**：Mac 和手機都安裝 [Tailscale](https://tailscale.com/download)（個人使用免費）、登入同一個帳號，再重開 Blinders。網址旁顯示「在外可用」後，重新掃一次。
+- **在外面**：Mac 和手機都安裝 [Tailscale](https://tailscale.com/download)（個人使用免費）、登入同一個帳號，再按網址旁「說明」裡的「重新偵測」。顯示「在外可用」後，重新掃一次 QR code。
 - **Mac 要開著**：筆電闔上會睡眠，手機就連不到。連不到時仍看得到上次同步的內容，修改會在恢復連線後合併。
 
 ## 監督者的 AI（選用）
